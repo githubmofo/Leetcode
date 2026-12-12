@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/githubmofo/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/githubmofo/Leetcode/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/githubmofo/Leetcode/tree/master/0704-binary-search) |
+| [0867-transpose-matrix](https://github.com/githubmofo/Leetcode/tree/master/0867-transpose-matrix) |
 | [0912-sort-an-array](https://github.com/githubmofo/Leetcode/tree/master/0912-sort-an-array) |
 | [1023-camelcase-matching](https://github.com/githubmofo/Leetcode/tree/master/1023-camelcase-matching) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/githubmofo/Leetcode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/githubmofo/Leetcode/tree/master/0054-spiral-matrix) |
 | [0415-add-strings](https://github.com/githubmofo/Leetcode/tree/master/0415-add-strings) |
+| [0867-transpose-matrix](https://github.com/githubmofo/Leetcode/tree/master/0867-transpose-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/githubmofo/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2390-removing-stars-from-a-string](https://github.com/githubmofo/Leetcode/tree/master/2390-removing-stars-from-a-string) |
 ## Dynamic Programming
@@ -261,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/githubmofo/Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/githubmofo/Leetcode/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/githubmofo/Leetcode/tree/master/0073-set-matrix-zeroes) |
+| [0867-transpose-matrix](https://github.com/githubmofo/Leetcode/tree/master/0867-transpose-matrix) |
 ## Prefix Sum
 |  |
 | ------- |
