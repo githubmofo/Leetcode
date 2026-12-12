@@ -144,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/githubmofo/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0560-subarray-sum-equals-k](https://github.com/githubmofo/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/githubmofo/Leetcode/tree/master/0645-set-mismatch) |
+| [1796-second-largest-digit-in-a-string](https://github.com/githubmofo/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [3731-find-missing-elements](https://github.com/githubmofo/Leetcode/tree/master/3731-find-missing-elements) |
 ## String
 |  |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0709-to-lower-case](https://github.com/githubmofo/Leetcode/tree/master/0709-to-lower-case) |
 | [0796-rotate-string](https://github.com/githubmofo/Leetcode/tree/master/0796-rotate-string) |
 | [1023-camelcase-matching](https://github.com/githubmofo/Leetcode/tree/master/1023-camelcase-matching) |
+| [1796-second-largest-digit-in-a-string](https://github.com/githubmofo/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2390-removing-stars-from-a-string](https://github.com/githubmofo/Leetcode/tree/master/2390-removing-stars-from-a-string) |
 | [3136-valid-word](https://github.com/githubmofo/Leetcode/tree/master/3136-valid-word) |
 ## Database
